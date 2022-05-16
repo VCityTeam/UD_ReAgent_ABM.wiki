@@ -8,7 +8,7 @@ The project handle real-time visualisation tasks applied both to data and simula
  - For more complex 3D data, an additional screen gives the possibility to display a 3D representation of the city using [UD-VIZ](https://github.com/VCityTeam/UD-Viz/)
 
 # Application
-## [Ecole de l'Anthropocène](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbane - January 24th to January 30th
+## [Ecole de l'Anthropocène](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 24th to January 30th
 For the 2022 edition, the objective was to reflect on the theme of urban metabolism with, as a place of experimentation, the Gratte-Ciel district in Villeurbanne. During this workshop, students from the University of Lyon, from the masters GEONUM, MUSE, VEU, GAMAGORA, were brought together at the House of the Gratte-Ciel project.
 
 In this specific workshop, 2 TUI has been deployed in order to illustrate urban dynamic on the  Gratte Ciel District.
