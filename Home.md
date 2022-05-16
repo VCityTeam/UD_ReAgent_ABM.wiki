@@ -10,7 +10,7 @@ The project handle real-time visualisation tasks applied both to data and simula
 # Application
  - Ecole de l'Anthropocène - January 2022
 
-## TUBA: [SEMAINE OPEN DATA – DES DONNÉES POUR MIEUX EXPÉRIMENTER LA VILLE](https://www.tuba-lyon.com/evenement/semaine-open-data-des-donnees-pour-mieux-experimenter-la-ville/) - MARCH 2022
+## TUBA: [SEMAINE OPEN DATA – DES DONNÉES POUR MIEUX EXPÉRIMENTER LA VILLE](https://www.tuba-lyon.com/evenement/semaine-open-data-des-donnees-pour-mieux-experimenter-la-ville/) - February 29th to March 4th
 Throughout the week, go to TUBA to discover research work on data visualization.
 An augmented model of the Gratte-Ciel site in Villeurbanne will illustrate different scenarios of participatory uses applied to urban issues.
 Workshop about territorial mediation support allowing the visualization and prospective scripting of data through an augmented model.
