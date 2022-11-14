@@ -19,8 +19,8 @@ Demo/Workshop done already
 
 | WorkShop                                        | Date | Lieu | Commentaire |
 | -------------------------------------------- | ----------- | ----------- | ----------- |
-| Ecole de l'Anthropocène  | January 2021        |      Maison du Projet        | Big Table + Gratte Ciel Module + CityScope Module (Remploi)|
-| Tuba  | March 2021        |      Tuba        | Big Table + Gratte Ciel |
-| ERASME Bio Inspired Workshop  | March 2021        |   ERASME | Big Table + Gratte Ciel + CityScope Module|
-| ERASME  | April - May  2021        |   ERASME | Big Table + Gratte Ciel |
-
+| Ecole de l'Anthropocène  | January 2022        |      Maison du Projet        | Big Table + Gratte Ciel Module + CityScope Module (Remploi)|
+| Tuba  | March 2022        |      Tuba        | Big Table + Gratte Ciel |
+| ERASME Bio Inspired Workshop  | March 2022       |   ERASME | Big Table + Gratte Ciel + CityScope Module|
+| ERASME  | April - May  2022        |   ERASME | Big Table + Gratte Ciel |
+| Lyon 2  | October  2021        |   Campus des Berges du Rhone | CityScope Module + Gratte Ciel |
