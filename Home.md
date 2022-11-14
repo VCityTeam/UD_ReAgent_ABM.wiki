@@ -26,6 +26,8 @@ To explore, question and propose new avenues of use applied to the public sphere
 In this context, a specific version of CityScope has been developed and deployed for the [Pieds à terre](https://www.erasme.org/Pieds-a-terre). An interactive game of modulation of public space in connection with planetary limits using a TUI gives the possibility to create islands of multiple and interconnected uses within the Presqu’île de Lyon to replace rectilinear and unifunctional approaches.
 
 ## [Fete de la Science 2022](https://www.fetedelascience.fr/quoi-revent-les-maquettes) - Campus des Berges du Rhône - October 8th 2022
-2 version of the Reagent TUI has been deployed and shown to a wide and diverse audience representing almost 300 personnes in one day. During this exhibition the Gratte-Ciel project has been exposed and the table developped during the Bio-Inspired workshop in Erasme has also been deployed. A video of the event can be seen [here](https://youtu.be/LnaSwI9qkxA).
+2 version of the Reagent TUI has been deployed and shown to a wide and diverse audience representing almost 300 personnes in one day. During this exhibition the Gratte-Ciel project has been exposed and the table developped during the Bio-Inspired workshop in Erasme has also been deployed. 
+
+More details can be seen in this [video](https://youtu.be/LnaSwI9qkxA).
 
 
