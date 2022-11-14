@@ -23,4 +23,4 @@ Demo/Workshop done already
 | Tuba  | March 2022        |      Tuba        | Big Table + Gratte Ciel |
 | ERASME Bio Inspired Workshop  | March 2022       |   ERASME | Big Table + Gratte Ciel + CityScope Module|
 | ERASME  | April - May  2022        |   ERASME | Big Table + Gratte Ciel |
-| Lyon 2  | October  2021        |   Campus des Berges du Rhone | CityScope Module + Gratte Ciel |
+| Lyon 2  | October  2022        |   Campus des Berges du Rhone | CityScope Module + Gratte Ciel |
