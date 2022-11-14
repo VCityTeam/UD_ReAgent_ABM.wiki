@@ -11,7 +11,7 @@ The project handle real-time visualisation tasks applied both to data and simula
 ## [Ecole de l'Anthropocène](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 24th to January 30th
 For the 2022 edition, the objective was to reflect on the theme of urban metabolism with, as a place of experimentation, the Gratte-Ciel district in Villeurbanne. During this workshop, students from the University of Lyon, from the masters GEONUM, MUSE, VEU, GAMAGORA, were brought together at the House of the Gratte-Ciel project.
 
-In this specific workshop, 2 TUI has been deployed in order to illustrate urban dynamic on the  Gratte Ciel District.
+In this specific workshop, 2 TUI has been deployed in order to illustrate urban dynamic on the  Gratte Ciel District. One model used for data visualization representing a 1/500 scale model of the Gratte Ciel and an interactive CityScope module dedicate to explore the Reusage of material in the construction process.
 
 More details can be seen in this [video](https://www.youtube.com/watch?v=rco2e4YZI84)  
 
@@ -24,5 +24,8 @@ Workshop about territorial mediation support allowing the visualization and pros
 To explore, question and propose new avenues of use applied to the public sphere, Erasme organized, in partnership with the DSAA of Villefontaine, CREA Mont-Blanc, Holomea and the University of Lyon, a sprint of open innovation. From March 14 to April 1, it brought together some sixty actors with varied profiles: researchers in biodiversity, modelling, botany or biology, designers, entrepreneurs and students.
 
 In this context, a specific version of CityScope has been developed and deployed for the [Pieds à terre](https://www.erasme.org/Pieds-a-terre). An interactive game of modulation of public space in connection with planetary limits using a TUI gives the possibility to create islands of multiple and interconnected uses within the Presqu’île de Lyon to replace rectilinear and unifunctional approaches.
+
+## [Fete de la Science 2022](https://www.fetedelascience.fr/quoi-revent-les-maquettes) - Campus des Berges du Rhône - October 8th 2022
+2 version of the Reagent TUI has been deployed and shown to a wide and diverse audience representing almost 300 personnes in one day. During this exhibition the Gratte-Ciel project has been exposed and the table developped during the Bio-Inspired workshop in Erasme has also been deployed. A video of the event can be seen [here](https://youtu.be/LnaSwI9qkxA).
 
 
