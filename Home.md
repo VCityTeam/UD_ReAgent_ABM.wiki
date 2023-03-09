@@ -35,6 +35,9 @@ In this specific workshop, 2 TUI has been deployed in order to illustrate urban 
 
 # Application abroad
 - ## MIT Media Lab CityScience
+### [Autonomous Food Delivery](https://www.media.mit.edu/projects/autonomous-food-delivery/overview/)
+In this study we are exploring the possibility of utilizing autonomous vehicles for food deliveries, which are traditionally done by cars in the US. Substituting traditional combustion cars for lightweight autonomous electric vehicles could potentially bring benefits in terms of CO2 emissions. To achieve our goal, we have built a multi-layer agent-based simulation model in [GAMA platform](https://gama-platform.org/). This model can be used to size each vehicle’s fleet needed to answer the food delivery demand previously generated, to analyze the average distance traveled by each system, or to assess the corresponding environmental impacts, among others. Moreover, the model allows to introduce different types of vehicles, vary autonomous driving speeds, battery lives, and recharging techniques.
+
 - ## IRD
 - ## Learning Planet Intitute
 
