@@ -8,7 +8,7 @@ The project handle real-time visualisation tasks applied both to data and simula
  - For more complex 3D data, an additional screen gives the possibility to display a 3D representation of the city using [UD-VIZ](https://github.com/VCityTeam/UD-Viz/)
 
 # Application
-## [Ecole de l'Anthropocène](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 24th to January 30th
+## [Ecole de l'Anthropocène 2022](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 24th to January 30th
 For the 2022 edition, the objective was to reflect on the theme of urban metabolism with, as a place of experimentation, the Gratte-Ciel district in Villeurbanne. During this workshop, students from the University of Lyon, from the masters GEONUM, MUSE, VEU, GAMAGORA, were brought together at the House of the Gratte-Ciel project.
 
 In this specific workshop, 2 TUI has been deployed in order to illustrate urban dynamic on the  Gratte Ciel District. One model used for data visualization representing a 1/500 scale model of the Gratte Ciel and an interactive CityScope module dedicate to explore the Reusage of material in the construction process.
@@ -27,6 +27,11 @@ In this context, a specific version of CityScope has been developed and deployed
 
 ## [Fete de la Science 2022](https://www.fetedelascience.fr/quoi-revent-les-maquettes) - Campus des Berges du Rhône - October 8th 2022
 2 version of the Reagent TUI has been deployed and shown to a wide and diverse audience representing almost 300 personnes in one day. During this exhibition the Gratte-Ciel project has been exposed and the table developped during the Bio-Inspired workshop in Erasme has also been deployed. 
+
+## [Ecole de l'Anthropocène 2023](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 23th to January 27th
+For the 2023 edition, the objective was to reflect on the theme of urban metabolism with, as a place of experimentation, the Gratte-Ciel district in Villeurbanne. During this workshop, students from the University of Lyon, from the masters GEONUM, MUSE, VEU, GAMAGORA, were brought together at the House of the Gratte-Ciel project.
+
+In this specific workshop, 2 TUI has been deployed in order to illustrate urban dynamic on the  Gratte Ciel District. One model used for data visualization representing a 1/500 scale model of the Gratte Ciel and an interactive CityScope module dedicate to explore the Reusage of material in the construction process.
 
 More details can be seen in this [video](https://youtu.be/LnaSwI9qkxA).
 
