@@ -38,6 +38,9 @@ In this specific workshop, 2 TUI has been deployed in order to illustrate urban 
 ### [Autonomous Food Delivery](https://www.media.mit.edu/projects/autonomous-food-delivery/overview/)
 In this study we are exploring the possibility of utilizing autonomous vehicles for food deliveries, which are traditionally done by cars in the US. Substituting traditional combustion cars for lightweight autonomous electric vehicles could potentially bring benefits in terms of CO2 emissions. To achieve our goal, we have built a multi-layer agent-based simulation model in [GAMA platform](https://gama-platform.org/). This model can be used to size each vehicle’s fleet needed to answer the food delivery demand previously generated, to analyze the average distance traveled by each system, or to assess the corresponding environmental impacts, among others. Moreover, the model allows to introduce different types of vehicles, vary autonomous driving speeds, battery lives, and recharging techniques.
 
+### [Urban Mobility Swarms](https://www.media.mit.edu/projects/urban-mobility-swarms/overview/)
+Urban mobility can often be categorized as a complex system---e.g., a nonlinear system composed of many components that interact with each other and have interdependent relationships. Current trends in urban mobility systems point toward shared, more lightweight, and more autonomous vehicles, with planning solutions that are less centralized and can handle increasingly complex transportation networks. In this study, we study planning solutions for shared micro-mobility systems of autonomous vehicles using the MIT Autonomous Bicycle, which has both self-driving and manual driving modes.
+
 - ## IRD
 - ## Learning Planet Intitute
 
