@@ -27,6 +27,7 @@ In this context, a specific version of CityScope has been developed and deployed
 
 ## [Fete de la Science 2022](https://www.fetedelascience.fr/quoi-revent-les-maquettes) - Campus des Berges du Rhône - October 8th 2022
 Two versions of the Reagent TUI have been deployed and shown to a wide and diverse audience representing almost 300 personnes in one day. During this exhibition the Gratte-Ciel project has been exposed and the table developped during the Bio-Inspired workshop in Erasme has also been deployed. 
+More details can be seen in this [video](https://youtu.be/LnaSwI9qkxA).
 
 ## [Ecole de l'Anthropocène 2023](https://projet.liris.cnrs.fr/vcity/DatAgora/fr/ateliersma/workshopma4.html) - Maison du Projet Villeurbanne - January 23th to January 27th
 For the 2023 edition, the objective was to reflect on the theme of urban metabolism with, as a place of experimentation, the Gratte-Ciel district in Villeurbanne. During this workshop, students from the University of Lyon, from the masters GEONUM, MUSE, VEU, GAMAGORA, were brought together at the House of the Gratte-Ciel project.
@@ -44,6 +45,6 @@ Urban mobility can often be categorized as a complex system---e.g., a nonlinear 
 - ## IRD
 - ## Learning Planet Intitute
 
-More details can be seen in this [video](https://youtu.be/LnaSwI9qkxA).
+
 
 
